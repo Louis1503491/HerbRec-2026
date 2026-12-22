@@ -1,0 +1,11 @@
+__pycache__/
+*.zip
+*.csv
+*.npz
+data/
+mesh.txt
+herb.txt
+metrics.py
+.venv/
+*.npy
+

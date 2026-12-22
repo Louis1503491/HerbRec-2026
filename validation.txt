@@ -1,0 +1,31 @@
+14000 18500 {'popular': 0.17688839, 'base': 0.22264653, 'no_mask_model': 0.21626902, 'no_moment_style': 0.21404178, 'no_text': 0.22008431, 'no_frequency': 0.21755835, 'full': 0.2132591, 'single_base': 0.21456598, 'multi_base': 0.24347099, 'single_full': 0.2055047, 'multi_full': 0.233243, 'seen_base': 0.22034973, 'seen_no_text': 0.21720744, 'seen_full': 0.21010217, 'unseen_base': 0.23532889, 'unseen_no_text': 0.23596967, 'unseen_full': 0.23069085, 'multi_seen_base': 0.25102386, 'multi_seen_no_text': 0.24757412, 'multi_seen_full': 0.23458411, 'multi_unseen_base': 0.2368425, 'multi_unseen_no_text': 0.23750242, 'multi_unseen_full': 0.23206602, 'text_replaced': 0.32533333, 'text_better': 0.03, 'text_worse': 0.07, 'text_equal_after_replacement': 0.22533333, 'text_order_only': 0.30933333}
+18500 23000 {'popular': 0.17636351, 'base': 0.22818065, 'no_mask_model': 0.22614091, 'no_moment_style': 0.2238563, 'no_text': 0.22635429, 'no_frequency': 0.22842135, 'full': 0.22449969, 'single_base': 0.21449923, 'multi_base': 0.25866452, 'single_full': 0.2092347, 'multi_full': 0.25851194, 'seen_base': 0.2254372, 'seen_no_text': 0.22288532, 'seen_full': 0.22049472, 'unseen_base': 0.24408603, 'unseen_no_text': 0.24646595, 'unseen_full': 0.24771885, 'multi_seen_base': 0.27045701, 'multi_seen_no_text': 0.27141054, 'multi_seen_full': 0.26674421, 'multi_unseen_base': 0.2447715, 'multi_unseen_no_text': 0.24751732, 'multi_unseen_full': 0.24881329, 'text_replaced': 0.32977778, 'text_better': 0.046, 'text_worse': 0.054, 'text_equal_after_replacement': 0.22977778, 'text_order_only': 0.28488889}
+23000 27012 {'popular': 0.17451362, 'base': 0.2296994, 'no_mask_model': 0.23202309, 'no_moment_style': 0.22990206, 'no_text': 0.23315861, 'no_frequency': 0.23202598, 'full': 0.2317421, 'single_base': 0.21825583, 'multi_base': 0.25690195, 'single_full': 0.22189593, 'multi_full': 0.25514747, 'seen_base': 0.22859866, 'seen_no_text': 0.23273629, 'seen_full': 0.23116476, 'unseen_base': 0.23604579, 'unseen_no_text': 0.23559356, 'unseen_full': 0.23507084, 'multi_seen_base': 0.2720911, 'multi_seen_no_text': 0.275766, 'multi_seen_full': 0.27038642, 'multi_unseen_base': 0.24037808, 'multi_unseen_no_text': 0.23911418, 'multi_unseen_full': 0.23856942, 'text_replaced': 0.32303091, 'text_better': 0.04661017, 'text_worse': 0.05832502, 'text_equal_after_replacement': 0.21809571, 'text_order_only': 0.33025922}
+popular 13012 0.17597465554209651
+base 13012 0.22673503918475799
+no_mask_model 13012 0.22454052519713905
+no_moment_style 13012 0.22232619420529176
+no_text 13012 0.22628389715664934
+no_frequency 13012 0.22577596417056664
+full 13012 0.2228453622760972
+single_base 9172 0.21567945490906912
+multi_base 3840 0.2531417628765857
+single_full 9172 0.21181458010060253
+multi_full 3840 0.24919284511819023
+seen_base 11067 0.2246624461439548
+seen_no_text 11067 0.22397393657987183
+seen_full 11067 0.22021327198539561
+unseen_base 1945 0.23852804030690125
+unseen_no_text 1945 0.23942751345649368
+unseen_full 1945 0.2378218883671998
+multi_seen_base 1961 0.26514584719116857
+multi_seen_no_text 1961 0.2656380851101719
+multi_seen_full 1961 0.2582507852537996
+multi_unseen_base 1879 0.24061381751155264
+multi_unseen_no_text 1879 0.24140163713136029
+multi_unseen_full 1879 0.23973961435399116
+text_replaced 4244 out of 13012
+text_better 529 out of 13012
+text_worse 792 out of 13012
+text_equal_after_replacement 2923 out of 13012
+text_order_only 3999 out of 13012
